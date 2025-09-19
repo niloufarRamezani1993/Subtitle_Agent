@@ -1,0 +1,17 @@
+# Core
+faster-whisper
+moviepy
+yt-dlp
+requests
+deep-translator
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Bot
+python-telegram-bot==21.4
+aiohttp
+python-dotenv
